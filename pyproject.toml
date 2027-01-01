@@ -1,0 +1,17 @@
+[project]
+name = "model-calculator"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "bibhuti", email = "bhusan.bibhutimohapatra@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+model-calculator = "model_calculator:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
